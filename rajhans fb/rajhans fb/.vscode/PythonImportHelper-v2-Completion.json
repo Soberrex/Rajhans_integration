@@ -1,0 +1,1490 @@
+[
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Request",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Request",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Request",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Query",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Request",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Request",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Request",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Request",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "UploadFile",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "File",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Request",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Request",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "EmailStr",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "EmailStr",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "EmailStr",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "EmailStr",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "EmailStr",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "ObjectId",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "ObjectId",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "ObjectId",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "ObjectId",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "ObjectId",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "ObjectId",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "ObjectId",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "ObjectId",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "ObjectId",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "ObjectId",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "ObjectId",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "db",
+        "importPath": "database",
+        "description": "database",
+        "isExtraImport": true,
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "db",
+        "importPath": "database",
+        "description": "database",
+        "isExtraImport": true,
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "JSONResponse",
+        "importPath": "fastapi.responses",
+        "description": "fastapi.responses",
+        "isExtraImport": true,
+        "detail": "fastapi.responses",
+        "documentation": {}
+    },
+    {
+        "label": "JSONResponse",
+        "importPath": "fastapi.responses",
+        "description": "fastapi.responses",
+        "isExtraImport": true,
+        "detail": "fastapi.responses",
+        "documentation": {}
+    },
+    {
+        "label": "FileResponse",
+        "importPath": "fastapi.responses",
+        "description": "fastapi.responses",
+        "isExtraImport": true,
+        "detail": "fastapi.responses",
+        "documentation": {}
+    },
+    {
+        "label": "JSONResponse",
+        "importPath": "fastapi.responses",
+        "description": "fastapi.responses",
+        "isExtraImport": true,
+        "detail": "fastapi.responses",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "datetime",
+        "description": "datetime",
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "shutil",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "shutil",
+        "description": "shutil",
+        "detail": "shutil",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "MongoClient",
+        "importPath": "pymongo",
+        "description": "pymongo",
+        "isExtraImport": true,
+        "detail": "pymongo",
+        "documentation": {}
+    },
+    {
+        "label": "MongoClient",
+        "importPath": "pymongo",
+        "description": "pymongo",
+        "isExtraImport": true,
+        "detail": "pymongo",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "CORSMiddleware",
+        "importPath": "fastapi.middleware.cors",
+        "description": "fastapi.middleware.cors",
+        "isExtraImport": true,
+        "detail": "fastapi.middleware.cors",
+        "documentation": {}
+    },
+    {
+        "label": "StaticFiles",
+        "importPath": "fastapi.staticfiles",
+        "description": "fastapi.staticfiles",
+        "isExtraImport": true,
+        "detail": "fastapi.staticfiles",
+        "documentation": {}
+    },
+    {
+        "label": "asynccontextmanager",
+        "importPath": "contextlib",
+        "description": "contextlib",
+        "isExtraImport": true,
+        "detail": "contextlib",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncIOMotorClient",
+        "importPath": "motor.motor_asyncio",
+        "description": "motor.motor_asyncio",
+        "isExtraImport": true,
+        "detail": "motor.motor_asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncIOMotorClient",
+        "importPath": "motor.motor_asyncio",
+        "description": "motor.motor_asyncio",
+        "isExtraImport": true,
+        "detail": "motor.motor_asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "agents",
+        "importPath": "routers",
+        "description": "routers",
+        "isExtraImport": true,
+        "detail": "routers",
+        "documentation": {}
+    },
+    {
+        "label": "customers",
+        "importPath": "routers",
+        "description": "routers",
+        "isExtraImport": true,
+        "detail": "routers",
+        "documentation": {}
+    },
+    {
+        "label": "dealers",
+        "importPath": "routers",
+        "description": "routers",
+        "isExtraImport": true,
+        "detail": "routers",
+        "documentation": {}
+    },
+    {
+        "label": "emi",
+        "importPath": "routers",
+        "description": "routers",
+        "isExtraImport": true,
+        "detail": "routers",
+        "documentation": {}
+    },
+    {
+        "label": "loans",
+        "importPath": "routers",
+        "description": "routers",
+        "isExtraImport": true,
+        "detail": "routers",
+        "documentation": {}
+    },
+    {
+        "label": "receipts",
+        "importPath": "routers",
+        "description": "routers",
+        "isExtraImport": true,
+        "detail": "routers",
+        "documentation": {}
+    },
+    {
+        "label": "reports",
+        "importPath": "routers",
+        "description": "routers",
+        "isExtraImport": true,
+        "detail": "routers",
+        "documentation": {}
+    },
+    {
+        "label": "transactions",
+        "importPath": "routers",
+        "description": "routers",
+        "isExtraImport": true,
+        "detail": "routers",
+        "documentation": {}
+    },
+    {
+        "label": "uploads",
+        "importPath": "routers",
+        "description": "routers",
+        "isExtraImport": true,
+        "detail": "routers",
+        "documentation": {}
+    },
+    {
+        "label": "coborrower",
+        "importPath": "routers",
+        "description": "routers",
+        "isExtraImport": true,
+        "detail": "routers",
+        "documentation": {}
+    },
+    {
+        "label": "gurantors",
+        "importPath": "routers",
+        "description": "routers",
+        "isExtraImport": true,
+        "detail": "routers",
+        "documentation": {}
+    },
+    {
+        "label": "home",
+        "importPath": "routers",
+        "description": "routers",
+        "isExtraImport": true,
+        "detail": "routers",
+        "documentation": {}
+    },
+    {
+        "label": "asyncio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "asyncio",
+        "description": "asyncio",
+        "detail": "asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "ConnectionFailure",
+        "importPath": "pymongo.errors",
+        "description": "pymongo.errors",
+        "isExtraImport": true,
+        "detail": "pymongo.errors",
+        "documentation": {}
+    },
+    {
+        "label": "OperationFailure",
+        "importPath": "pymongo.errors",
+        "description": "pymongo.errors",
+        "isExtraImport": true,
+        "detail": "pymongo.errors",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Agent",
+        "kind": 6,
+        "importPath": "backend.routers.agents",
+        "description": "backend.routers.agents",
+        "peekOfCode": "class Agent(BaseModel):\n    name: str\n    phone: str\n    email: Optional[EmailStr] = None\n    branch: Optional[str] = None\nclass AgentUpdate(BaseModel):\n    name: Optional[str] = None\n    phone: Optional[str] = None\n    email: Optional[EmailStr] = None\n    branch: Optional[str] = None",
+        "detail": "backend.routers.agents",
+        "documentation": {}
+    },
+    {
+        "label": "AgentUpdate",
+        "kind": 6,
+        "importPath": "backend.routers.agents",
+        "description": "backend.routers.agents",
+        "peekOfCode": "class AgentUpdate(BaseModel):\n    name: Optional[str] = None\n    phone: Optional[str] = None\n    email: Optional[EmailStr] = None\n    branch: Optional[str] = None\n# ---------- Helpers ----------\ndef serialize_agent(agent: dict) -> dict:\n    return {\n        \"id\": str(agent[\"_id\"]),\n        \"name\": agent.get(\"name\"),",
+        "detail": "backend.routers.agents",
+        "documentation": {}
+    },
+    {
+        "label": "serialize_agent",
+        "kind": 2,
+        "importPath": "backend.routers.agents",
+        "description": "backend.routers.agents",
+        "peekOfCode": "def serialize_agent(agent: dict) -> dict:\n    return {\n        \"id\": str(agent[\"_id\"]),\n        \"name\": agent.get(\"name\"),\n        \"phone\": agent.get(\"phone\"),\n        \"email\": agent.get(\"email\"),\n        \"branch\": agent.get(\"branch\")\n    }\n# ---------- Routes ----------\n@router.get(\"/\", response_model=List[dict])",
+        "detail": "backend.routers.agents",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "backend.routers.agents",
+        "description": "backend.routers.agents",
+        "peekOfCode": "router = APIRouter(\n    prefix=\"/agents\",\n    tags=[\"Agents\"]\n)\n# ---------- Models ----------\nclass Agent(BaseModel):\n    name: str\n    phone: str\n    email: Optional[EmailStr] = None\n    branch: Optional[str] = None",
+        "detail": "backend.routers.agents",
+        "documentation": {}
+    },
+    {
+        "label": "Address",
+        "kind": 6,
+        "importPath": "backend.routers.coborrower",
+        "description": "backend.routers.coborrower",
+        "peekOfCode": "class Address(BaseModel):\n    addressLine1: Optional[str] = None\n    addressLine2: Optional[str] = None\n    city: Optional[str] = None\n    pinCode: Optional[str] = None\nclass CoborrowerBase(BaseModel):\n    coborrowerId: Optional[str] = None\n    entryDate: Optional[str] = None\n    customertype: Optional[str] = None\n    title: Optional[str] = None",
+        "detail": "backend.routers.coborrower",
+        "documentation": {}
+    },
+    {
+        "label": "CoborrowerBase",
+        "kind": 6,
+        "importPath": "backend.routers.coborrower",
+        "description": "backend.routers.coborrower",
+        "peekOfCode": "class CoborrowerBase(BaseModel):\n    coborrowerId: Optional[str] = None\n    entryDate: Optional[str] = None\n    customertype: Optional[str] = None\n    title: Optional[str] = None\n    customerName: str\n    fatherName: Optional[str] = None\n    motherName: Optional[str] = None\n    dateOfBirth: Optional[str] = None\n    mobile: Optional[str] = None",
+        "detail": "backend.routers.coborrower",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "backend.routers.coborrower",
+        "description": "backend.routers.coborrower",
+        "peekOfCode": "router = APIRouter(prefix=\"/coborrowers\", tags=[\"Coborrowers\"])\n# ---------- Pydantic Model ----------\nclass Address(BaseModel):\n    addressLine1: Optional[str] = None\n    addressLine2: Optional[str] = None\n    city: Optional[str] = None\n    pinCode: Optional[str] = None\nclass CoborrowerBase(BaseModel):\n    coborrowerId: Optional[str] = None\n    entryDate: Optional[str] = None",
+        "detail": "backend.routers.coborrower",
+        "documentation": {}
+    },
+    {
+        "label": "MockCollection",
+        "kind": 6,
+        "importPath": "backend.routers.customers",
+        "description": "backend.routers.customers",
+        "peekOfCode": "class MockCollection:\n    def find(self): return []\n    def find_one(self, query): return None\n    def insert_one(self, data): return type('Result', (object,), {'inserted_id': ObjectId()})()\n    def update_one(self, query, update): return type('Result', (object,), {'modified_count': 1})()\n    def delete_one(self, query): return type('Result', (object,), {'deleted_count': 1})()\n# IMPORTANT: Use your actual database connection here\n# collection = db[\"customers\"]\ncollection = MockCollection() \nrouter = APIRouter()",
+        "detail": "backend.routers.customers",
+        "documentation": {}
+    },
+    {
+        "label": "Customer",
+        "kind": 6,
+        "importPath": "backend.routers.customers",
+        "description": "backend.routers.customers",
+        "peekOfCode": "class Customer(BaseModel):\n    # Omit 'id' for POST/PUT, it's added by MongoDB/Serialization\n    name: str\n    phone: str\n    email: Optional[EmailStr] = None\n    address: Optional[str] = None\nclass UpdateCustomer(BaseModel):\n    name: Optional[str] = None\n    phone: Optional[str] = None\n    email: Optional[EmailStr] = None",
+        "detail": "backend.routers.customers",
+        "documentation": {}
+    },
+    {
+        "label": "UpdateCustomer",
+        "kind": 6,
+        "importPath": "backend.routers.customers",
+        "description": "backend.routers.customers",
+        "peekOfCode": "class UpdateCustomer(BaseModel):\n    name: Optional[str] = None\n    phone: Optional[str] = None\n    email: Optional[EmailStr] = None\n    address: Optional[str] = None\n# ------------------------\n# Helpers\n# ------------------------\ndef serialize_customer(customer) -> dict:\n    \"\"\"Convert MongoDB document to JSON-serializable dict\"\"\"",
+        "detail": "backend.routers.customers",
+        "documentation": {}
+    },
+    {
+        "label": "serialize_customer",
+        "kind": 2,
+        "importPath": "backend.routers.customers",
+        "description": "backend.routers.customers",
+        "peekOfCode": "def serialize_customer(customer) -> dict:\n    \"\"\"Convert MongoDB document to JSON-serializable dict\"\"\"\n    return {\n        \"id\": str(customer[\"_id\"]), # Use 'id' for the frontend\n        \"name\": customer.get(\"name\", \"\"),\n        \"phone\": customer.get(\"phone\", \"\"),\n        \"email\": customer.get(\"email\", \"\"),\n        \"address\": customer.get(\"address\", \"\")\n    }\n# ------------------------",
+        "detail": "backend.routers.customers",
+        "documentation": {}
+    },
+    {
+        "label": "collection",
+        "kind": 5,
+        "importPath": "backend.routers.customers",
+        "description": "backend.routers.customers",
+        "peekOfCode": "collection = MockCollection() \nrouter = APIRouter()\n# ------------------------\n# Models\n# ------------------------\nclass Customer(BaseModel):\n    # Omit 'id' for POST/PUT, it's added by MongoDB/Serialization\n    name: str\n    phone: str\n    email: Optional[EmailStr] = None",
+        "detail": "backend.routers.customers",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "backend.routers.customers",
+        "description": "backend.routers.customers",
+        "peekOfCode": "router = APIRouter()\n# ------------------------\n# Models\n# ------------------------\nclass Customer(BaseModel):\n    # Omit 'id' for POST/PUT, it's added by MongoDB/Serialization\n    name: str\n    phone: str\n    email: Optional[EmailStr] = None\n    address: Optional[str] = None",
+        "detail": "backend.routers.customers",
+        "documentation": {}
+    },
+    {
+        "label": "DealerBase",
+        "kind": 6,
+        "importPath": "backend.routers.dealers",
+        "description": "backend.routers.dealers",
+        "peekOfCode": "class DealerBase(BaseModel):\n    name: str\n    phone: Optional[str] = None\n    email: Optional[EmailStr] = None\n    location: Optional[str] = None\nclass DealerUpdate(BaseModel):\n    name: Optional[str] = None\n    phone: Optional[str] = None\n    email: Optional[EmailStr] = None\n    location: Optional[str] = None",
+        "detail": "backend.routers.dealers",
+        "documentation": {}
+    },
+    {
+        "label": "DealerUpdate",
+        "kind": 6,
+        "importPath": "backend.routers.dealers",
+        "description": "backend.routers.dealers",
+        "peekOfCode": "class DealerUpdate(BaseModel):\n    name: Optional[str] = None\n    phone: Optional[str] = None\n    email: Optional[EmailStr] = None\n    location: Optional[str] = None\n# ---------- Helpers ----------\ndef serialize_dealer(dealer: dict) -> dict:\n    return {\n        \"id\": str(dealer[\"_id\"]),\n        \"name\": dealer.get(\"name\"),",
+        "detail": "backend.routers.dealers",
+        "documentation": {}
+    },
+    {
+        "label": "serialize_dealer",
+        "kind": 2,
+        "importPath": "backend.routers.dealers",
+        "description": "backend.routers.dealers",
+        "peekOfCode": "def serialize_dealer(dealer: dict) -> dict:\n    return {\n        \"id\": str(dealer[\"_id\"]),\n        \"name\": dealer.get(\"name\"),\n        \"phone\": dealer.get(\"phone\"),\n        \"email\": dealer.get(\"email\"),\n        \"location\": dealer.get(\"location\")\n    }\n# ---------- Routes ----------\n@router.get(\"/\", response_model=List[dict])",
+        "detail": "backend.routers.dealers",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "backend.routers.dealers",
+        "description": "backend.routers.dealers",
+        "peekOfCode": "router = APIRouter(\n    prefix=\"/dealers\",\n    tags=[\"Dealers\"]\n)\n# ---------- Models ----------\nclass DealerBase(BaseModel):\n    name: str\n    phone: Optional[str] = None\n    email: Optional[EmailStr] = None\n    location: Optional[str] = None",
+        "detail": "backend.routers.dealers",
+        "documentation": {}
+    },
+    {
+        "label": "EmiRecordBase",
+        "kind": 6,
+        "importPath": "backend.routers.emi",
+        "description": "backend.routers.emi",
+        "peekOfCode": "class EmiRecordBase(BaseModel):\n    loanAcNo: str\n    date: str\n    amount: float\n    status: str = \"Paid\"\nclass EmiRecordInDB(EmiRecordBase):\n    id: str | None = None  # Use 'id' for frontend keying\n# ----------------------------\n# POST: Add new EMI record (Create)\n# ----------------------------",
+        "detail": "backend.routers.emi",
+        "documentation": {}
+    },
+    {
+        "label": "EmiRecordInDB",
+        "kind": 6,
+        "importPath": "backend.routers.emi",
+        "description": "backend.routers.emi",
+        "peekOfCode": "class EmiRecordInDB(EmiRecordBase):\n    id: str | None = None  # Use 'id' for frontend keying\n# ----------------------------\n# POST: Add new EMI record (Create)\n# ----------------------------\n@router.post(\"/emihistory\", status_code=status.HTTP_201_CREATED)\nasync def add_emi_record(record: EmiRecordBase):\n    doc = record.dict()\n    # MongoDB's Motor driver handles the insertion\n    result = await db[\"emihistory\"].insert_one(doc)",
+        "detail": "backend.routers.emi",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "backend.routers.emi",
+        "description": "backend.routers.emi",
+        "peekOfCode": "router = APIRouter()\n# ----------------------------\n# MODELS\n# ----------------------------\n# Add a custom ID field for the response model\nclass EmiRecordBase(BaseModel):\n    loanAcNo: str\n    date: str\n    amount: float\n    status: str = \"Paid\"",
+        "detail": "backend.routers.emi",
+        "documentation": {}
+    },
+    {
+        "label": "Address",
+        "kind": 6,
+        "importPath": "backend.routers.gurantors",
+        "description": "backend.routers.gurantors",
+        "peekOfCode": "class Address(BaseModel):\n    addressLine1: str\n    addressLine2: str | None = None\n    city: str\n    pinCode: str\n# Model for POST (All required fields present)\nclass GuarantorCreate(BaseModel):\n    guarantorId: str\n    entryDate: str\n    customertype: str",
+        "detail": "backend.routers.gurantors",
+        "documentation": {}
+    },
+    {
+        "label": "GuarantorCreate",
+        "kind": 6,
+        "importPath": "backend.routers.gurantors",
+        "description": "backend.routers.gurantors",
+        "peekOfCode": "class GuarantorCreate(BaseModel):\n    guarantorId: str\n    entryDate: str\n    customertype: str\n    title: str | None = None\n    guarantorName: str\n    fatherName: str\n    motherName: str\n    dateOfBirth: str\n    mobile: str",
+        "detail": "backend.routers.gurantors",
+        "documentation": {}
+    },
+    {
+        "label": "GuarantorUpdate",
+        "kind": 6,
+        "importPath": "backend.routers.gurantors",
+        "description": "backend.routers.gurantors",
+        "peekOfCode": "class GuarantorUpdate(BaseModel):\n    guarantorId: str | None = None\n    entryDate: str | None = None\n    customertype: str | None = None\n    title: str | None = None\n    guarantorName: str | None = None\n    fatherName: str | None = None\n    motherName: str | None = None\n    dateOfBirth: str | None = None\n    mobile: str | None = None",
+        "detail": "backend.routers.gurantors",
+        "documentation": {}
+    },
+    {
+        "label": "serialize_guarantor",
+        "kind": 2,
+        "importPath": "backend.routers.gurantors",
+        "description": "backend.routers.gurantors",
+        "peekOfCode": "def serialize_guarantor(guarantor) -> dict:\n    \"\"\"Convert MongoDB document to JSON-serializable dict, moving _id to id\"\"\"\n    guarantor[\"_id\"] = str(guarantor[\"_id\"])\n    # You might want to rename _id to id for frontend consistency:\n    # guarantor[\"id\"] = guarantor.pop(\"_id\") \n    return guarantor\n# ---------- Routes ----------\n@router.post(\"/\", response_model=dict)\nasync def create_guarantor(guarantor: GuarantorCreate):\n    \"\"\"Create a new guarantor record\"\"\"",
+        "detail": "backend.routers.gurantors",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "backend.routers.gurantors",
+        "description": "backend.routers.gurantors",
+        "peekOfCode": "router = APIRouter(prefix=\"/guarantors\", tags=[\"Guarantors\"])\n# Access the correct collection\ncollection = db[\"guarantors\"]\n# ---------- Pydantic Models ----------\nclass Address(BaseModel):\n    addressLine1: str\n    addressLine2: str | None = None\n    city: str\n    pinCode: str\n# Model for POST (All required fields present)",
+        "detail": "backend.routers.gurantors",
+        "documentation": {}
+    },
+    {
+        "label": "collection",
+        "kind": 5,
+        "importPath": "backend.routers.gurantors",
+        "description": "backend.routers.gurantors",
+        "peekOfCode": "collection = db[\"guarantors\"]\n# ---------- Pydantic Models ----------\nclass Address(BaseModel):\n    addressLine1: str\n    addressLine2: str | None = None\n    city: str\n    pinCode: str\n# Model for POST (All required fields present)\nclass GuarantorCreate(BaseModel):\n    guarantorId: str",
+        "detail": "backend.routers.gurantors",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "backend.routers.home",
+        "description": "backend.routers.home",
+        "peekOfCode": "router = APIRouter()\n@router.get(\"/\")\nasync def root_status():\n    \"\"\"\n    Provides a simple status check for the API root.\n    This endpoint is typically not used directly by a static frontend Home component,\n    but serves as the main entry point for API health checks.\n    \"\"\"\n    return JSONResponse(content={\n        \"message\": \"Welcome to the Rajhans Dashboard API!\",",
+        "detail": "backend.routers.home",
+        "documentation": {}
+    },
+    {
+        "label": "Loan",
+        "kind": 6,
+        "importPath": "backend.routers.loans",
+        "description": "backend.routers.loans",
+        "peekOfCode": "class Loan(BaseModel):\n    customerId: str = Field(..., description=\"Customer's MongoDB ObjectId as string\")\n    amount: float\n    tenure: int = Field(..., description=\"Tenure in months\")\n    rate: float = Field(..., description=\"Interest rate (%)\")\n    status: Optional[str] = \"active\"\nclass LoanUpdate(BaseModel):\n    amount: Optional[float] = None\n    tenure: Optional[int] = None\n    rate: Optional[float] = None",
+        "detail": "backend.routers.loans",
+        "documentation": {}
+    },
+    {
+        "label": "LoanUpdate",
+        "kind": 6,
+        "importPath": "backend.routers.loans",
+        "description": "backend.routers.loans",
+        "peekOfCode": "class LoanUpdate(BaseModel):\n    amount: Optional[float] = None\n    tenure: Optional[int] = None\n    rate: Optional[float] = None\n    status: Optional[str] = None\n# ---------- Helpers ----------\ndef serialize_loan(loan: dict) -> dict:\n    return {\n        \"id\": str(loan[\"_id\"]),\n        \"customerId\": str(loan[\"customerId\"]),",
+        "detail": "backend.routers.loans",
+        "documentation": {}
+    },
+    {
+        "label": "serialize_loan",
+        "kind": 2,
+        "importPath": "backend.routers.loans",
+        "description": "backend.routers.loans",
+        "peekOfCode": "def serialize_loan(loan: dict) -> dict:\n    return {\n        \"id\": str(loan[\"_id\"]),\n        \"customerId\": str(loan[\"customerId\"]),\n        \"amount\": loan[\"amount\"],\n        \"tenure\": loan[\"tenure\"],\n        \"rate\": loan[\"rate\"],\n        \"status\": loan.get(\"status\", \"active\")\n    }\n# ---------- Routes ----------",
+        "detail": "backend.routers.loans",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "backend.routers.loans",
+        "description": "backend.routers.loans",
+        "peekOfCode": "router = APIRouter(\n    prefix=\"/loans\",\n    tags=[\"Loans\"]\n)\n# ---------- Models ----------\nclass Loan(BaseModel):\n    customerId: str = Field(..., description=\"Customer's MongoDB ObjectId as string\")\n    amount: float\n    tenure: int = Field(..., description=\"Tenure in months\")\n    rate: float = Field(..., description=\"Interest rate (%)\")",
+        "detail": "backend.routers.loans",
+        "documentation": {}
+    },
+    {
+        "label": "ReceiptCreate",
+        "kind": 6,
+        "importPath": "backend.routers.receipts",
+        "description": "backend.routers.receipts",
+        "peekOfCode": "class ReceiptCreate(BaseModel):\n    customerId: str = Field(..., description=\"MongoDB ObjectId as string\")\n    amount: float = Field(..., gt=0, description=\"Amount must be positive\")\n    mode: Optional[str] = \"cash\"\n    date: Optional[str] = None  # Server will fill if not provided\nclass ReceiptUpdate(BaseModel):\n    customerId: Optional[str] = None\n    amount: Optional[float] = None\n    mode: Optional[str] = None\n    date: Optional[str] = None",
+        "detail": "backend.routers.receipts",
+        "documentation": {}
+    },
+    {
+        "label": "ReceiptUpdate",
+        "kind": 6,
+        "importPath": "backend.routers.receipts",
+        "description": "backend.routers.receipts",
+        "peekOfCode": "class ReceiptUpdate(BaseModel):\n    customerId: Optional[str] = None\n    amount: Optional[float] = None\n    mode: Optional[str] = None\n    date: Optional[str] = None\n# ---------- Helper ----------\ndef serialize_receipt(receipt: dict) -> dict:\n    return {\n        \"id\": str(receipt[\"_id\"]),\n        \"customerId\": str(receipt[\"customerId\"]) if isinstance(receipt[\"customerId\"], ObjectId) else receipt[\"customerId\"],",
+        "detail": "backend.routers.receipts",
+        "documentation": {}
+    },
+    {
+        "label": "serialize_receipt",
+        "kind": 2,
+        "importPath": "backend.routers.receipts",
+        "description": "backend.routers.receipts",
+        "peekOfCode": "def serialize_receipt(receipt: dict) -> dict:\n    return {\n        \"id\": str(receipt[\"_id\"]),\n        \"customerId\": str(receipt[\"customerId\"]) if isinstance(receipt[\"customerId\"], ObjectId) else receipt[\"customerId\"],\n        \"amount\": receipt[\"amount\"],\n        \"mode\": receipt.get(\"mode\", \"cash\"),\n        \"date\": receipt.get(\"date\", \"\")\n    }\n# ---------- Routes ----------\n@router.get(\"/\", response_model=List[dict])",
+        "detail": "backend.routers.receipts",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "backend.routers.receipts",
+        "description": "backend.routers.receipts",
+        "peekOfCode": "router = APIRouter(\n    prefix=\"/receipts\",\n    tags=[\"Receipts\"]\n)\n# ---------- Models ----------\nclass ReceiptCreate(BaseModel):\n    customerId: str = Field(..., description=\"MongoDB ObjectId as string\")\n    amount: float = Field(..., gt=0, description=\"Amount must be positive\")\n    mode: Optional[str] = \"cash\"\n    date: Optional[str] = None  # Server will fill if not provided",
+        "detail": "backend.routers.receipts",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "backend.routers.reports",
+        "description": "backend.routers.reports",
+        "peekOfCode": "router = APIRouter(\n    prefix=\"/reports\",\n    tags=[\"Reports\"]\n)\n@router.get(\"/\")\nasync def get_reports(request: Request):\n    db = request.app.state.db\n    try:\n        total_customers = await db[\"customers\"].count_documents({})\n        total_loans = await db[\"loans\"].count_documents({})",
+        "detail": "backend.routers.reports",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionBase",
+        "kind": 6,
+        "importPath": "backend.routers.transactions",
+        "description": "backend.routers.transactions",
+        "peekOfCode": "class TransactionBase(BaseModel):\n    customerId: str\n    loanId: Optional[str] = None\n    amount: float\n    type: str = Field(..., pattern=\"^(credit|debit)$\", description=\"Transaction type: credit or debit\")\n    date: Optional[str] = None\n    remarks: Optional[str] = None\nclass TransactionUpdate(BaseModel):\n    customerId: Optional[str] = None\n    loanId: Optional[str] = None",
+        "detail": "backend.routers.transactions",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionUpdate",
+        "kind": 6,
+        "importPath": "backend.routers.transactions",
+        "description": "backend.routers.transactions",
+        "peekOfCode": "class TransactionUpdate(BaseModel):\n    customerId: Optional[str] = None\n    loanId: Optional[str] = None\n    amount: Optional[float] = None\n    type: Optional[str] = Field(None, pattern=\"^(credit|debit)$\")\n    date: Optional[str] = None\n    remarks: Optional[str] = None\ndef serialize_transaction(txn) -> dict:\n    return {\n        \"id\": str(txn[\"_id\"]),",
+        "detail": "backend.routers.transactions",
+        "documentation": {}
+    },
+    {
+        "label": "serialize_transaction",
+        "kind": 2,
+        "importPath": "backend.routers.transactions",
+        "description": "backend.routers.transactions",
+        "peekOfCode": "def serialize_transaction(txn) -> dict:\n    return {\n        \"id\": str(txn[\"_id\"]),\n        \"customerId\": str(txn.get(\"customerId\", \"\")),\n        \"loanId\": str(txn.get(\"loanId\", \"\")),\n        \"amount\": txn.get(\"amount\", 0),\n        \"type\": txn.get(\"type\", \"\"),\n        \"date\": txn.get(\"date\", \"\"),\n        \"remarks\": txn.get(\"remarks\", \"\")\n    }",
+        "detail": "backend.routers.transactions",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "backend.routers.transactions",
+        "description": "backend.routers.transactions",
+        "peekOfCode": "router = APIRouter(prefix=\"/transactions\", tags=[\"Transactions\"])\nclass TransactionBase(BaseModel):\n    customerId: str\n    loanId: Optional[str] = None\n    amount: float\n    type: str = Field(..., pattern=\"^(credit|debit)$\", description=\"Transaction type: credit or debit\")\n    date: Optional[str] = None\n    remarks: Optional[str] = None\nclass TransactionUpdate(BaseModel):\n    customerId: Optional[str] = None",
+        "detail": "backend.routers.transactions",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "backend.routers.uploads",
+        "description": "backend.routers.uploads",
+        "peekOfCode": "router = APIRouter(\n    prefix=\"/uploads\",\n    tags=[\"Uploads\"]\n)\nUPLOAD_DIR = \"assets/uploads\"\nos.makedirs(UPLOAD_DIR, exist_ok=True)\n# ---------- Helpers ----------\nasync def save_file(file: UploadFile, path: str):\n    with open(path, \"wb\") as buffer:\n        shutil.copyfileobj(file.file, buffer)",
+        "detail": "backend.routers.uploads",
+        "documentation": {}
+    },
+    {
+        "label": "UPLOAD_DIR",
+        "kind": 5,
+        "importPath": "backend.routers.uploads",
+        "description": "backend.routers.uploads",
+        "peekOfCode": "UPLOAD_DIR = \"assets/uploads\"\nos.makedirs(UPLOAD_DIR, exist_ok=True)\n# ---------- Helpers ----------\nasync def save_file(file: UploadFile, path: str):\n    with open(path, \"wb\") as buffer:\n        shutil.copyfileobj(file.file, buffer)\n# ---------- Routes ----------\n@router.post(\"/\")\nasync def upload_file(request: Request, file: UploadFile = File(...)):\n    filename = os.path.basename(file.filename)",
+        "detail": "backend.routers.uploads",
+        "documentation": {}
+    },
+    {
+        "label": "save_to_json",
+        "kind": 2,
+        "importPath": "backend.utils.json_logger",
+        "description": "backend.utils.json_logger",
+        "peekOfCode": "def save_to_json(collection_name: str, document: dict):\n    filename = f\"{collection_name}.json\"\n    path = os.path.join(BACKUP_DIR, filename)\n    data = []\n    if os.path.exists(path):\n        with open(path, \"r\") as f:\n            try:\n                data = json.load(f)\n            except:\n                data = []",
+        "detail": "backend.utils.json_logger",
+        "documentation": {}
+    },
+    {
+        "label": "BACKUP_DIR",
+        "kind": 5,
+        "importPath": "backend.utils.json_logger",
+        "description": "backend.utils.json_logger",
+        "peekOfCode": "BACKUP_DIR = \"assets/json_backup\"\nos.makedirs(BACKUP_DIR, exist_ok=True)\ndef save_to_json(collection_name: str, document: dict):\n    filename = f\"{collection_name}.json\"\n    path = os.path.join(BACKUP_DIR, filename)\n    data = []\n    if os.path.exists(path):\n        with open(path, \"r\") as f:\n            try:\n                data = json.load(f)",
+        "detail": "backend.utils.json_logger",
+        "documentation": {}
+    },
+    {
+        "label": "MONGO_URI",
+        "kind": 5,
+        "importPath": "backend.database",
+        "description": "backend.database",
+        "peekOfCode": "MONGO_URI = os.getenv(\"MONGO_URI\", \"mongodb://localhost:27017/\")\nclient = MongoClient(MONGO_URI)\ndb = client[\"rajhans_db\"]",
+        "detail": "backend.database",
+        "documentation": {}
+    },
+    {
+        "label": "client",
+        "kind": 5,
+        "importPath": "backend.database",
+        "description": "backend.database",
+        "peekOfCode": "client = MongoClient(MONGO_URI)\ndb = client[\"rajhans_db\"]",
+        "detail": "backend.database",
+        "documentation": {}
+    },
+    {
+        "label": "db",
+        "kind": 5,
+        "importPath": "backend.database",
+        "description": "backend.database",
+        "peekOfCode": "db = client[\"rajhans_db\"]",
+        "detail": "backend.database",
+        "documentation": {}
+    },
+    {
+        "label": "MONGO_URI",
+        "kind": 5,
+        "importPath": "backend.main",
+        "description": "backend.main",
+        "peekOfCode": "MONGO_URI = os.getenv(\"MONGO_URI\", \"mongodb://localhost:27017/\")\nDB_NAME = os.getenv(\"DB_NAME\", \"rajhans_db\")\n@asynccontextmanager\nasync def lifespan(app: FastAPI):\n    try:\n        app.state.mongo_client = AsyncIOMotorClient(MONGO_URI)\n        app.state.db = app.state.mongo_client[DB_NAME]\n        await app.state.db.command(\"ping\")\n        print(\"✅ MongoDB connection established!\")\n    except Exception as e:",
+        "detail": "backend.main",
+        "documentation": {}
+    },
+    {
+        "label": "DB_NAME",
+        "kind": 5,
+        "importPath": "backend.main",
+        "description": "backend.main",
+        "peekOfCode": "DB_NAME = os.getenv(\"DB_NAME\", \"rajhans_db\")\n@asynccontextmanager\nasync def lifespan(app: FastAPI):\n    try:\n        app.state.mongo_client = AsyncIOMotorClient(MONGO_URI)\n        app.state.db = app.state.mongo_client[DB_NAME]\n        await app.state.db.command(\"ping\")\n        print(\"✅ MongoDB connection established!\")\n    except Exception as e:\n        print(f\"❌ MongoDB connection failed: {e}\")",
+        "detail": "backend.main",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "backend.main",
+        "description": "backend.main",
+        "peekOfCode": "app = FastAPI(title=\"Rajhans Motors API (Integrated)\", lifespan=lifespan)\n# CORS\norigins = [\n    \"http://localhost:3000\",\n    \"http://localhost:5173\",\n    \"http://localhost:5174\",\n    \"http://localhost:8080\",\n    \"https://rajhans-dashboard-final.vercel.app\"\n]\napp.add_middleware(",
+        "detail": "backend.main",
+        "documentation": {}
+    },
+    {
+        "label": "origins",
+        "kind": 5,
+        "importPath": "backend.main",
+        "description": "backend.main",
+        "peekOfCode": "origins = [\n    \"http://localhost:3000\",\n    \"http://localhost:5173\",\n    \"http://localhost:5174\",\n    \"http://localhost:8080\",\n    \"https://rajhans-dashboard-final.vercel.app\"\n]\napp.add_middleware(\n    CORSMiddleware,\n    allow_origins=origins + [\"*\"],",
+        "detail": "backend.main",
+        "documentation": {}
+    },
+    {
+        "label": "spa_path",
+        "kind": 5,
+        "importPath": "backend.main",
+        "description": "backend.main",
+        "peekOfCode": "spa_path = \"assets/spa\"\nif os.path.isdir(spa_path):\n    app.mount(\"/assets\", StaticFiles(directory=spa_path, html=False), name=\"spa_assets\")\n    @app.get(\"/\")\n    async def serve_root():\n        return FileResponse(os.path.join(spa_path, \"index.html\"))\n    @app.get(\"/{full_path:path}\")\n    async def serve_spa(full_path: str):\n        if full_path.startswith(\"api/\") or full_path.startswith(\"health\"):\n            return JSONResponse(status_code=404, content={\"detail\": \"Not Found\"})",
+        "detail": "backend.main",
+        "documentation": {}
+    },
+    {
+        "label": "MONGO_URI",
+        "kind": 5,
+        "importPath": "backend.seed_db",
+        "description": "backend.seed_db",
+        "peekOfCode": "MONGO_URI = os.getenv(\"MONGO_URI\", \"mongodb://localhost:27017/\")\nclient = AsyncIOMotorClient(MONGO_URI)\ndb = client[\"rajhans_db\"]\nsample_agents = [\n    {\n        \"_id\": ObjectId(),  # let’s assign IDs so you see them\n        \"name\": \"Alice Agent\",\n        \"phone\": \"9991112222\",\n        \"email\": \"alice@agency.com\",\n        \"branch\": \"Bangalore\"",
+        "detail": "backend.seed_db",
+        "documentation": {}
+    },
+    {
+        "label": "client",
+        "kind": 5,
+        "importPath": "backend.seed_db",
+        "description": "backend.seed_db",
+        "peekOfCode": "client = AsyncIOMotorClient(MONGO_URI)\ndb = client[\"rajhans_db\"]\nsample_agents = [\n    {\n        \"_id\": ObjectId(),  # let’s assign IDs so you see them\n        \"name\": \"Alice Agent\",\n        \"phone\": \"9991112222\",\n        \"email\": \"alice@agency.com\",\n        \"branch\": \"Bangalore\"\n    },",
+        "detail": "backend.seed_db",
+        "documentation": {}
+    },
+    {
+        "label": "db",
+        "kind": 5,
+        "importPath": "backend.seed_db",
+        "description": "backend.seed_db",
+        "peekOfCode": "db = client[\"rajhans_db\"]\nsample_agents = [\n    {\n        \"_id\": ObjectId(),  # let’s assign IDs so you see them\n        \"name\": \"Alice Agent\",\n        \"phone\": \"9991112222\",\n        \"email\": \"alice@agency.com\",\n        \"branch\": \"Bangalore\"\n    },\n    {",
+        "detail": "backend.seed_db",
+        "documentation": {}
+    },
+    {
+        "label": "sample_agents",
+        "kind": 5,
+        "importPath": "backend.seed_db",
+        "description": "backend.seed_db",
+        "peekOfCode": "sample_agents = [\n    {\n        \"_id\": ObjectId(),  # let’s assign IDs so you see them\n        \"name\": \"Alice Agent\",\n        \"phone\": \"9991112222\",\n        \"email\": \"alice@agency.com\",\n        \"branch\": \"Bangalore\"\n    },\n    {\n        \"_id\": ObjectId(),",
+        "detail": "backend.seed_db",
+        "documentation": {}
+    },
+    {
+        "label": "sample_dealers",
+        "kind": 5,
+        "importPath": "backend.seed_db",
+        "description": "backend.seed_db",
+        "peekOfCode": "sample_dealers = [\n    {\n        \"_id\": ObjectId(),\n        \"name\": \"Sharma Motors\",\n        \"phone\": \"7774443333\",\n        \"email\": \"info@sharmamotors.com\",\n        \"location\": \"Delhi\"\n    },\n    {\n        \"_id\": ObjectId(),",
+        "detail": "backend.seed_db",
+        "documentation": {}
+    },
+    {
+        "label": "dotenv_path",
+        "kind": 5,
+        "importPath": "backend.test_mongo",
+        "description": "backend.test_mongo",
+        "peekOfCode": "dotenv_path = Path(__file__).parent / '.env'\nload_dotenv(dotenv_path=dotenv_path)\n# Retrieve the URI and print a mask to confirm it's loaded\nMONGO_URI = os.getenv(\"MONGO_URI\")\nif not MONGO_URI:\n    print(\"FATAL: MONGO_URI is not loaded from .env file.\")\nelse:\n    # Use a short timeout to prevent endless hanging\n    print(\"Attempting to connect to MongoDB. URI loaded.\")\n    try:",
+        "detail": "backend.test_mongo",
+        "documentation": {}
+    },
+    {
+        "label": "MONGO_URI",
+        "kind": 5,
+        "importPath": "backend.test_mongo",
+        "description": "backend.test_mongo",
+        "peekOfCode": "MONGO_URI = os.getenv(\"MONGO_URI\")\nif not MONGO_URI:\n    print(\"FATAL: MONGO_URI is not loaded from .env file.\")\nelse:\n    # Use a short timeout to prevent endless hanging\n    print(\"Attempting to connect to MongoDB. URI loaded.\")\n    try:\n        # 5 second timeout\n        client = MongoClient(MONGO_URI, serverSelectionTimeoutMS=5000)\n        # The next line attempts a command, forcing the connection",
+        "detail": "backend.test_mongo",
+        "documentation": {}
+    }
+]
